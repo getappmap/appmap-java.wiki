@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+Our latest up-to-date documentation can be found at [appmap.io/docs](appmap.io/docs)
+
 ## Table of Contents
 1. [Is there a mapping checklist for configuring my Java application?](#is-there-a-mapping-checklist-for-configuring-my-java-application)
 1. [How do I fix an `unknown template for ordinal` error?](#-How-do-I-fix-an-unknown-template-for-ordinal-error)
