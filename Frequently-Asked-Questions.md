@@ -48,6 +48,6 @@ ignoring multiple packages: https://github.com/powermock/powermock/issues/989.)
 ## I've read through the FAQ and still haven't answered my question
 Have you gone through:
 - [appmap-java README](https://github.com/applandinc/appmap-java)
-- [setup docs on appland.com](https://appland.com/docs/)
+- [setup docs on appmap.io](https://appmap.io/docs/)
 
 and still haven't found an answer to your question? Then come join us on [Slack](https://appland.com/slack) and get help from the AppMap community!
