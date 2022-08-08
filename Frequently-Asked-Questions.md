@@ -8,7 +8,7 @@ Our latest up-to-date documentation can be found at [appmap.io/docs](appmap.io/d
 1. [I've read through the FAQ and still haven't answered my question](#ive-read-through-the-faq-and-still-havent-answered-my-question)
 
 ## Is there a mapping checklist for configuring my Java application?
-- [ ] [appmap-ruby client](https://github.com/applandinc/appmap-java/releases)
+- [ ] [appmap-java client](https://github.com/applandinc/appmap-java/releases)
 - [ ] [appmap.yml](https://github.com/applandinc/appmap-java#configuration)
 - [ ] [run with javaagent](https://github.com/applandinc/appmap-java#running)
 
